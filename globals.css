@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-gray: #545454;
+  --brand-gold: #d8ae4e;
+  --brand-pink: #dd93bd;
+  --brand-blue: #61b1e2;
+  --brand-white: #ffffff;
+  --brand-black: #0f0f0f;
+}
+
+html, body, #__next { height: 100%; background: #0f0f0f; }
